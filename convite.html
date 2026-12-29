@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e8decf">
+<title>Nosso convite — Ana Elisa e Guilherme</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap">
+<style>
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body { margin:0; background:#eee7dc; color:#75604d; font-family:"Cormorant Garamond",Georgia,serif; }
+main { width:100%; max-width:1100px; margin:0 auto; padding:24px; }
+.invitation { position:relative; padding:70px 80px; background:#e8decf; border:7px double #c1b19a; outline:1px solid #fffaf0; outline-offset:-12px; text-align:center; box-shadow:0 12px 40px #55412b15; }
+.invitation::before,.invitation::after { content:"❧"; position:absolute; left:50%; transform:translateX(-50%); color:#a18a6a; font-size:40px; line-height:1; }
+.invitation::before { top:16px; }
+.invitation::after { bottom:16px; transform:translateX(-50%) rotate(180deg); }
+p { margin:0; font-style:italic; font-size:23px; line-height:1.5; }
+.verse { max-width:760px; margin:0 auto; font-size:19px; }
+.verse span { white-space:nowrap; }
+.blessing { margin-top:34px; font-size:28px; }
+.parents { display:flex; justify-content:space-between; gap:24px; margin:24px 0 38px; }
+.parents p { font-size:21px; }
+h1 { margin:0 0 28px; font-family:"Pinyon Script","Brush Script MT",cursive; font-size:clamp(44px,6.5vw,78px); font-weight:400; line-height:1.25; color:#8b7057; }
+.details { max-width:760px; margin:34px auto 0; }
+strong { font-weight:500; }
+.reception { margin-top:24px; }
+.actions { display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; padding:28px 0 max(16px,env(safe-area-inset-bottom)); }
+.continue { display:inline-flex; align-items:center; justify-content:center; width:100%; max-width:360px; min-height:54px; padding:14px 22px; background:#64283e; border-radius:32px; color:#fffaf0; text-decoration:none; font-size:21px; }
+.actions p { font-size:18px; }
+.replay { display:inline-block; min-height:44px; padding:12px; color:#64283e; font-size:18px; text-underline-offset:4px; }
+a:focus-visible { outline:3px solid #64283e; outline-offset:4px; }
+@media (max-width:700px) {
+ main { padding:12px; }
+ .invitation { padding:58px 22px; border-width:5px; outline-offset:-10px; }
+ p { font-size:21px; line-height:1.5; }
+ .verse { font-size:18px; }
+ .verse span { display:block; margin-top:6px; }
+ .blessing { margin-top:28px; font-size:24px; }
+ .parents { flex-direction:column; gap:16px; margin:24px 0 30px; }
+ .parents p { font-size:20px; }
+ h1 { font-size:clamp(43px,11vw,64px); margin-bottom:24px; }
+ h1 span { display:block; }
+ h1 .and { font-size:.65em; margin:4px 0; }
+ .details { margin-top:28px; }
+ .actions { padding-left:8px; padding-right:8px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <article class="invitation" aria-labelledby="couple">
+    <p class="verse">E, sobre tudo isto, revesti-vos de amor, que é o vínculo da perfeição. <span>Colossenses 3:14.</span></p>
+    <p class="blessing">Com a benção de Deus e de seus pais,</p>
+    <div class="parents">
+      <p>Ramon Gomes Esteves<br>Miriam Selma de Assus Gimes</p>
+      <p>Renato Miguel<br>Leila Reis Miguel</p>
+    </div>
+    <h1 id="couple"><span>Ana Elisa</span> <span class="and">e</span> <span>Guilherme</span></h1>
+    <p>convidam para a cerimônia de casamento</p>
+    <p class="details">a realizar-se às quinze horas e trinta minutos do dia <strong>24 de abril de 2027</strong>, no <strong>Cerimonial Ítalo Lounge</strong>, localizado na Rua Renato Nascimento Daher Carneiro, n° 1.036, Ilha do Boi, Vitória – ES.</p>
+    <p class="reception">Após a cerimônia, os convidados serão recepcionados no mesmo local.</p>
+  </article>
+  <nav class="actions" aria-label="Próximos passos">
+    <a class="continue" href="https://noivos.casar.com/guilherme-e-ana-2027-04-24">Acessar o site dos noivos →</a>
+    <p>Confirme sua presença e veja os detalhes do nosso casamento.</p>
+    <a class="replay" href="index.html">Ver o envelope novamente</a>
+  </nav>
+</main>
+</body>
+</html>
